@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberShield Lab | Learn Cyber Security by Playing</title>
+  <meta name="description" content="A gamified cyber security awareness lab: spot phishing emails, inspect fake links, judge scam messages and forge strong passwords." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/theme.css" />
+  <link rel="stylesheet" href="css/landing.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a href="index.html" class="logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></svg>
+        <span>CYBER<b>SHIELD</b></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="on">Home</a>
+        <a href="lab.html">Lab</a>
+        <a href="dashboard.html">Dashboard</a>
+      </nav>
+      <span class="xp-chip" id="navXp">LVL 1 | 0 XP</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">// SECURITY AWARENESS TRAINING</p>
+          <h1 class="h-display hero-title"><span class="glitch" data-text="CYBERSHIELD">CYBERSHIELD</span><br /><span class="accent">LAB</span></h1>
+          <p class="hero-sub">Hackers do not break in. They trick you into opening the door. Train your eyes with timed challenges, earn XP and unlock badges.</p>
+          <div class="hero-btns">
+            <a href="lab.html" class="btn primary">Enter the lab</a>
+            <a href="#missions" class="btn">See missions</a>
+          </div>
+          <ul class="hero-facts mono">
+            <li><b data-count="25">0</b> challenges</li>
+            <li><b data-count="4">0</b> modules</li>
+            <li><b data-count="9">0</b> badges</li>
+          </ul>
+        </div>
+
+        <div class="panel term-card" aria-hidden="true">
+          <div class="term-top"><i></i><i></i><i></i><span class="mono">threat-scanner</span></div>
+          <pre class="term-body mono" id="termBody"></pre>
+        </div>
+      </div>
+      <div class="floor" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===== MISSIONS ===== -->
+    <section class="sec" id="missions">
+      <div class="wrap">
+        <p class="eyebrow">// 4 MODULES</p>
+        <h2 class="h-display sec-title">Pick your battlefield</h2>
+        <div class="grid4">
+          <article class="panel spot card"><span class="spot-fx"></span>
+            <span class="no mono">M1</span><h3 class="h-display">Phishing Radar</h3>
+            <p class="muted">Read emails like an analyst. Hover over links to see where they really go, then decide.</p>
+          </article>
+          <article class="panel spot card"><span class="spot-fx"></span>
+            <span class="no mono">M2</span><h3 class="h-display">URL Inspector</h3>
+            <p class="muted">Fake domains, extra letters, @ tricks. Learn to read a web address from right to left.</p>
+          </article>
+          <article class="panel spot card"><span class="spot-fx"></span>
+            <span class="no mono">M3</span><h3 class="h-display">Scam Shield</h3>
+            <p class="muted">SMS, WhatsApp and UPI messages from the real Indian scam playbook.</p>
+          </article>
+          <article class="panel spot card"><span class="spot-fx"></span>
+            <span class="no mono">M4</span><h3 class="h-display">Password Forge</h3>
+            <p class="muted">Build passwords against a live strength meter, then watch a crack simulator attack them.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS ===== -->
+    <section class="sec alt">
+      <div class="wrap">
+        <p class="eyebrow">// HOW IT WORKS</p>
+        <h2 class="h-display sec-title">Play. Score. Level up.</h2>
+        <ol class="steps">
+          <li class="panel"><b class="h-display">Play a round</b><p class="muted">Each question has a countdown. The faster you are right, the more points you get.</p></li>
+          <li class="panel"><b class="h-display">Learn from every answer</b><p class="muted">After each choice you see the red flags or green signs you should have noticed.</p></li>
+          <li class="panel"><b class="h-display">Track your growth</b><p class="muted">Earn XP, rank up from Script Kiddie to Zero-Day Hero and watch your dashboard improve.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="sec cta">
+      <div class="wrap">
+        <h2 class="h-display sec-title">Ready to think like a defender?</h2>
+        <p class="muted">No sign-up. Your progress is saved in your browser.</p>
+        <a href="lab.html" class="btn primary">Start your first mission</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <span class="mono">CyberShield Lab | Portfolio project</span>
+      <span class="mono muted">All brands in the examples are fictional.</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/fx.js"></script>
+  <script src="js/landing.js"></script>
+</body>
+</html>
